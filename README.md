@@ -1,6 +1,6 @@
 # 📚 Library Management System
 
-A console-based Library Management System developed in C# that allows users to manage books and library operations efficiently.
+A console-based Library Management System developed in Java that allows users to manage books and library operations efficiently.
 
 ---
 
@@ -17,8 +17,7 @@ A console-based Library Management System developed in C# that allows users to m
 
 ## 🛠 Technologies
 
-- C#
-- .NET
+- JAVA
 - Object-Oriented Programming (OOP)
 
 ---
